@@ -1,0 +1,13 @@
+Customer_ID,Age,Monthly_Income_USD,Employment_Years,Loan_Amount_USD,Interest_Rate_Pct,Monthly_Transactions,Credit_Score,Loan_Purpose,Default_Status
+BNK001,25,1200.0,3.0,3000.0,14.5,18,620,Personal,0
+BNK002,42,3500.0,12.0,10000.0,10.2,45,740,Business,0
+BNK003,31,2100.0,6.0,5000.0,12.0,28,690,Home Improvement,0
+BNK004,22,850.0,1.0,2500.0,18.0,12,580,Education,1
+BNK005,55,,20.0,12000.0,9.8,52,780,Business,0
+BNK006,38,2800.0,,7500.0,11.5,33,710,Personal,0
+BNK007,29,1500.0,4.0,4000.0,13.8,21,650,Medical,0
+BNK008,47,4200.0,15.0,15000.0,9.5,60,800,Business,0
+BNK009,24,950.0,2.0,2800.0,17.2,15,590,Personal,1
+BNK010,40,3100.0,14.0,8000.0,10.8,41,750,Home Improvement,0
+BNK011,35,,7.0,6000.0,12.5,30,680,Education,0
+BNK012,28,1750.0,3.5,4500.0,14.0,24,630,Personal,1
